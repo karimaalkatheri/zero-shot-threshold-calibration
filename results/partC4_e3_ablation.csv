@@ -1,0 +1,5 @@
+cross,B1_source,A_median_shift,B_quantile,E3_base,E3a_source_pool,E3b_narrow_rate,E3c_ridge,E3d_quantile,E3_combined,Oracle
+cross-task,0.534,0.626,0.63,0.568,0.568,0.597,0.577,0.579,0.6,0.652
+same task,0.779,0.778,0.777,0.661,0.767,0.655,0.623,0.641,0.777,0.787
+% of gap closed (cross-task),0.0,78.498,81.57,28.669,28.669,53.185,36.234,37.941,55.802,100.0
+macro-F1 (cross-task),0.434,0.622,0.629,0.495,0.495,0.559,0.513,0.526,0.56,0.637

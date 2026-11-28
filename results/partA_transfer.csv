@@ -1,0 +1,3 @@
+probe_source,test_target,published,reproduced
+MS MARCO (QA),CNN/DM (Summary),0.65,0.65 ± 0.05
+CNN/DM (Summary),MS MARCO (QA),0.78,0.71 ± 0.04

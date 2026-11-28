@@ -1,0 +1,946 @@
+source,target,seed,target_rate,method,acc,macro_f1,pred_hal,cross
+QA,QA,42,0.3,B0_fixed_0.5,0.54,0.5383380168606985,0.76,same task
+QA,QA,42,0.3,B1_source,0.952,0.9448529411764706,0.34,same task
+QA,QA,42,0.3,A_median_shift,0.78,0.7726333195535345,0.52,same task
+QA,QA,42,0.3,A_mean_shift,0.9,0.8901098901098901,0.4,same task
+QA,QA,42,0.3,B_quantile,0.792,0.7840388065652203,0.508,same task
+QA,QA,42,0.3,E3_learned,0.664,0.6626180836707153,0.636,same task
+QA,QA,42,0.3,Oracle,0.98,0.9759110443044072,0.288,same task
+QA,QA,42,0.5,B0_fixed_0.5,0.672,0.6324584050487665,0.828,same task
+QA,QA,42,0.5,B1_source,0.956,0.9559936630874846,0.512,same task
+QA,QA,42,0.5,A_median_shift,0.964,0.9639994239907839,0.504,same task
+QA,QA,42,0.5,A_mean_shift,0.956,0.9559936630874846,0.512,same task
+QA,QA,42,0.5,B_quantile,0.96,0.9599974398361495,0.508,same task
+QA,QA,42,0.5,E3_learned,0.948,0.9479325205466285,0.464,same task
+QA,QA,42,0.5,Oracle,0.964,0.9639994239907839,0.504,same task
+QA,QA,42,0.7,B0_fixed_0.5,0.8,0.6875,0.9,same task
+QA,QA,42,0.7,B1_source,0.948,0.9387843513966585,0.688,same task
+QA,QA,42,0.7,A_median_shift,0.848,0.83803873431533,0.548,same task
+QA,QA,42,0.7,A_mean_shift,0.916,0.9055942169714625,0.632,same task
+QA,QA,42,0.7,B_quantile,0.808,0.799317680112382,0.508,same task
+QA,QA,42,0.7,E3_learned,0.524,0.5212346513461755,0.224,same task
+QA,QA,42,0.7,Oracle,0.952,0.9432849364791289,0.692,same task
+QA,QA,43,0.3,B0_fixed_0.5,0.496,0.4904891304347826,0.804,same task
+QA,QA,43,0.3,B1_source,0.916,0.9055942169714625,0.368,same task
+QA,QA,43,0.3,A_median_shift,0.776,0.7688395746648173,0.524,same task
+QA,QA,43,0.3,A_mean_shift,0.856,0.8444951275139955,0.428,same task
+QA,QA,43,0.3,B_quantile,0.788,0.7802325388532285,0.512,same task
+QA,QA,43,0.3,E3_learned,0.7,0.4117647058823529,0.0,same task
+QA,QA,43,0.3,Oracle,0.952,0.942414004914005,0.292,same task
+QA,QA,43,0.5,B0_fixed_0.5,0.652,0.6040487156614662,0.848,same task
+QA,QA,43,0.5,B1_source,0.956,0.9559823929571829,0.52,same task
+QA,QA,43,0.5,A_median_shift,0.964,0.9639948152533965,0.512,same task
+QA,QA,43,0.5,A_mean_shift,0.972,0.971999551992832,0.504,same task
+QA,QA,43,0.5,B_quantile,0.964,0.9639948152533965,0.512,same task
+QA,QA,43,0.5,E3_learned,0.5,0.3333333333333333,0.0,same task
+QA,QA,43,0.5,Oracle,0.972,0.971999551992832,0.504,same task
+QA,QA,43,0.7,B0_fixed_0.5,0.808,0.7044043748152528,0.892,same task
+QA,QA,43,0.7,B1_source,0.952,0.9432849364791289,0.692,same task
+QA,QA,43,0.7,A_median_shift,0.836,0.8263271149968654,0.536,same task
+QA,QA,43,0.7,A_mean_shift,0.896,0.8860129068462401,0.596,same task
+QA,QA,43,0.7,B_quantile,0.812,0.8031529041228995,0.512,same task
+QA,QA,43,0.7,E3_learned,0.3,0.23076923076923078,0.0,same task
+QA,QA,43,0.7,Oracle,0.956,0.9478168466194804,0.696,same task
+QA,QA,44,0.3,B0_fixed_0.5,0.568,0.5675571785508361,0.732,same task
+QA,QA,44,0.3,B1_source,0.932,0.9216141942861359,0.336,same task
+QA,QA,44,0.3,A_median_shift,0.772,0.7643654402645721,0.52,same task
+QA,QA,44,0.3,A_mean_shift,0.864,0.8524305555555556,0.42,same task
+QA,QA,44,0.3,B_quantile,0.78,0.7719394271118409,0.512,same task
+QA,QA,44,0.3,E3_learned,0.66,0.6587715776796468,0.64,same task
+QA,QA,44,0.3,Oracle,0.952,0.9428571428571428,0.3,same task
+QA,QA,44,0.5,B0_fixed_0.5,0.688,0.6562301671250265,0.804,same task
+QA,QA,44,0.5,B1_source,0.92,0.919994879672299,0.508,same task
+QA,QA,44,0.5,A_median_shift,0.92,0.919994879672299,0.508,same task
+QA,QA,44,0.5,A_mean_shift,0.92,0.919994879672299,0.508,same task
+QA,QA,44,0.5,B_quantile,0.924,0.923989054423837,0.512,same task
+QA,QA,44,0.5,E3_learned,0.72,0.6961805555555556,0.22,same task
+QA,QA,44,0.5,Oracle,0.936,0.9359343968223461,0.468,same task
+QA,QA,44,0.7,B0_fixed_0.5,0.828,0.7477650813017669,0.864,same task
+QA,QA,44,0.7,B1_source,0.944,0.9343142406726221,0.684,same task
+QA,QA,44,0.7,A_median_shift,0.816,0.8069951664876477,0.516,same task
+QA,QA,44,0.7,A_mean_shift,0.904,0.8936471922858764,0.612,same task
+QA,QA,44,0.7,B_quantile,0.812,0.8031529041228995,0.512,same task
+QA,QA,44,0.7,E3_learned,0.3,0.23076923076923078,0.0,same task
+QA,QA,44,0.7,Oracle,0.964,0.956978144897608,0.704,same task
+QA,QA,45,0.3,B0_fixed_0.5,0.516,0.512560627789684,0.784,same task
+QA,QA,45,0.3,B1_source,0.932,0.9210785315035932,0.328,same task
+QA,QA,45,0.3,A_median_shift,0.768,0.7612618545837724,0.532,same task
+QA,QA,45,0.3,A_mean_shift,0.856,0.8459009656872817,0.444,same task
+QA,QA,45,0.3,B_quantile,0.788,0.7802325388532285,0.512,same task
+QA,QA,45,0.3,E3_learned,0.7,0.4117647058823529,0.0,same task
+QA,QA,45,0.3,Oracle,0.936,0.9259752757420978,0.332,same task
+QA,QA,45,0.5,B0_fixed_0.5,0.668,0.6268723813633993,0.832,same task
+QA,QA,45,0.5,B1_source,0.936,0.935983611804622,0.516,same task
+QA,QA,45,0.5,A_median_shift,0.932,0.931990206589749,0.512,same task
+QA,QA,45,0.5,A_mean_shift,0.936,0.935983611804622,0.516,same task
+QA,QA,45,0.5,B_quantile,0.932,0.931990206589749,0.512,same task
+QA,QA,45,0.5,E3_learned,0.5,0.3333333333333333,0.0,same task
+QA,QA,45,0.5,Oracle,0.936,0.9359631147540983,0.524,same task
+QA,QA,45,0.7,B0_fixed_0.5,0.812,0.712650705534225,0.888,same task
+QA,QA,45,0.7,B1_source,0.952,0.9432849364791289,0.692,same task
+QA,QA,45,0.7,A_median_shift,0.808,0.7986036519871106,0.516,same task
+QA,QA,45,0.7,A_mean_shift,0.872,0.860422918556773,0.588,same task
+QA,QA,45,0.7,B_quantile,0.804,0.7947764319579167,0.512,same task
+QA,QA,45,0.7,E3_learned,0.3,0.23076923076923078,0.0,same task
+QA,QA,45,0.7,Oracle,0.956,0.9478168466194804,0.696,same task
+QA,QA,46,0.3,B0_fixed_0.5,0.304,0.23716329966329966,0.996,same task
+QA,QA,46,0.3,B1_source,0.896,0.8752303439803439,0.292,same task
+QA,QA,46,0.3,A_median_shift,0.812,0.7983697983697984,0.44,same task
+QA,QA,46,0.3,A_mean_shift,0.848,0.8325223891121925,0.396,same task
+QA,QA,46,0.3,B_quantile,0.788,0.7763750822770924,0.472,same task
+QA,QA,46,0.3,E3_learned,0.904,0.87879767291532,0.244,same task
+QA,QA,46,0.3,Oracle,0.912,0.8878558029524508,0.236,same task
+QA,QA,46,0.5,B0_fixed_0.5,0.504,0.3421611068669892,0.996,same task
+QA,QA,46,0.5,B1_source,0.892,0.891915261565067,0.472,same task
+QA,QA,46,0.5,A_median_shift,0.888,0.8876476630713919,0.444,same task
+QA,QA,46,0.5,A_mean_shift,0.892,0.891915261565067,0.472,same task
+QA,QA,46,0.5,B_quantile,0.892,0.891915261565067,0.472,same task
+QA,QA,46,0.5,E3_learned,0.796,0.7878500474217541,0.304,same task
+QA,QA,46,0.5,Oracle,0.896,0.8959400614754098,0.476,same task
+QA,QA,46,0.7,B0_fixed_0.5,0.704,0.42589374379344586,0.996,same task
+QA,QA,46,0.7,B1_source,0.88,0.8638937282229965,0.644,same task
+QA,QA,46,0.7,A_median_shift,0.716,0.7115650238060417,0.424,same task
+QA,QA,46,0.7,A_mean_shift,0.812,0.8016911106985536,0.528,same task
+QA,QA,46,0.7,B_quantile,0.756,0.7485614416909862,0.472,same task
+QA,QA,46,0.7,E3_learned,0.436,0.4204113846002071,0.136,same task
+QA,QA,46,0.7,Oracle,0.888,0.8645615664422258,0.716,same task
+QA,Dialogue,42,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Dialogue,42,0.3,B1_source,0.304,0.23716329966329966,0.996,cross-task
+QA,Dialogue,42,0.3,A_median_shift,0.476,0.46151696016047616,0.536,cross-task
+QA,Dialogue,42,0.3,A_mean_shift,0.48,0.4648972602739726,0.532,cross-task
+QA,Dialogue,42,0.3,B_quantile,0.488,0.4684032161605422,0.508,cross-task
+QA,Dialogue,42,0.3,E3_learned,0.436,0.43555747706201664,0.728,cross-task
+QA,Dialogue,42,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+QA,Dialogue,42,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Dialogue,42,0.5,B1_source,0.504,0.3421611068669892,0.996,cross-task
+QA,Dialogue,42,0.5,A_median_shift,0.468,0.4660778803693296,0.56,cross-task
+QA,Dialogue,42,0.5,A_mean_shift,0.46,0.45853588102228426,0.552,cross-task
+QA,Dialogue,42,0.5,B_quantile,0.472,0.4719662058371735,0.508,cross-task
+QA,Dialogue,42,0.5,E3_learned,0.508,0.3925205950334854,0.936,cross-task
+QA,Dialogue,42,0.5,Oracle,0.536,0.5034586672145743,0.756,cross-task
+QA,Dialogue,42,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,42,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,42,0.7,A_median_shift,0.54,0.5044043371084794,0.568,cross-task
+QA,Dialogue,42,0.7,A_mean_shift,0.536,0.5012383048981839,0.564,cross-task
+QA,Dialogue,42,0.7,B_quantile,0.488,0.4648471469663522,0.508,cross-task
+QA,Dialogue,42,0.7,E3_learned,0.58,0.5190457868410927,0.656,cross-task
+QA,Dialogue,42,0.7,Oracle,0.704,0.42589374379344586,0.996,cross-task
+QA,Dialogue,43,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Dialogue,43,0.3,B1_source,0.304,0.23716329966329966,0.996,cross-task
+QA,Dialogue,43,0.3,A_median_shift,0.54,0.5296985163010584,0.552,cross-task
+QA,Dialogue,43,0.3,A_mean_shift,0.548,0.5314391866116004,0.512,cross-task
+QA,Dialogue,43,0.3,B_quantile,0.548,0.5314391866116004,0.512,cross-task
+QA,Dialogue,43,0.3,E3_learned,0.456,0.45428864920390344,0.756,cross-task
+QA,Dialogue,43,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+QA,Dialogue,43,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Dialogue,43,0.5,B1_source,0.5,0.3333333333333333,1.0,cross-task
+QA,Dialogue,43,0.5,A_median_shift,0.504,0.500805152979066,0.58,cross-task
+QA,Dialogue,43,0.5,A_mean_shift,0.5,0.4999279896305068,0.488,cross-task
+QA,Dialogue,43,0.5,B_quantile,0.516,0.5159302939623306,0.512,cross-task
+QA,Dialogue,43,0.5,E3_learned,0.504,0.5014153371075656,0.572,cross-task
+QA,Dialogue,43,0.5,Oracle,0.548,0.5006275300065405,0.808,cross-task
+QA,Dialogue,43,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,43,0.7,B1_source,0.704,0.42589374379344586,0.996,cross-task
+QA,Dialogue,43,0.7,A_median_shift,0.588,0.5561186671493338,0.568,cross-task
+QA,Dialogue,43,0.7,A_mean_shift,0.556,0.5351057948434437,0.512,cross-task
+QA,Dialogue,43,0.7,B_quantile,0.556,0.5351057948434437,0.512,cross-task
+QA,Dialogue,43,0.7,E3_learned,0.688,0.5673972845860324,0.828,cross-task
+QA,Dialogue,43,0.7,Oracle,0.724,0.4917351719261027,0.976,cross-task
+QA,Dialogue,44,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Dialogue,44,0.3,B1_source,0.3,0.23076923076923078,1.0,cross-task
+QA,Dialogue,44,0.3,A_median_shift,0.492,0.4840670144136239,0.576,cross-task
+QA,Dialogue,44,0.3,A_mean_shift,0.492,0.4829916464477048,0.568,cross-task
+QA,Dialogue,44,0.3,B_quantile,0.516,0.49826673964604995,0.512,cross-task
+QA,Dialogue,44,0.3,E3_learned,0.44,0.4394259721955282,0.732,cross-task
+QA,Dialogue,44,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+QA,Dialogue,44,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Dialogue,44,0.5,B1_source,0.5,0.3333333333333333,1.0,cross-task
+QA,Dialogue,44,0.5,A_median_shift,0.54,0.5367311751720137,0.584,cross-task
+QA,Dialogue,44,0.5,A_mean_shift,0.552,0.5515407777564225,0.532,cross-task
+QA,Dialogue,44,0.5,B_quantile,0.556,0.55593605479189,0.512,cross-task
+QA,Dialogue,44,0.5,E3_learned,0.552,0.5265151515151515,0.732,cross-task
+QA,Dialogue,44,0.5,Oracle,0.576,0.5583333333333333,0.7,cross-task
+QA,Dialogue,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,44,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,44,0.7,A_median_shift,0.572,0.540969540969541,0.56,cross-task
+QA,Dialogue,44,0.7,A_mean_shift,0.568,0.5396890343698855,0.548,cross-task
+QA,Dialogue,44,0.7,B_quantile,0.564,0.5434822670084267,0.512,cross-task
+QA,Dialogue,44,0.7,E3_learned,0.644,0.5565874170469718,0.744,cross-task
+QA,Dialogue,44,0.7,Oracle,0.712,0.47485120784222196,0.972,cross-task
+QA,Dialogue,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Dialogue,45,0.3,B1_source,0.32,0.2621527777777778,0.98,cross-task
+QA,Dialogue,45,0.3,A_median_shift,0.552,0.54251356120515,0.556,cross-task
+QA,Dialogue,45,0.3,A_mean_shift,0.58,0.5569695026244282,0.472,cross-task
+QA,Dialogue,45,0.3,B_quantile,0.548,0.5314391866116004,0.512,cross-task
+QA,Dialogue,45,0.3,E3_learned,0.408,0.39080611169652263,0.868,cross-task
+QA,Dialogue,45,0.3,Oracle,0.7,0.44753823035445944,0.024,cross-task
+QA,Dialogue,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Dialogue,45,0.5,B1_source,0.508,0.35086867492769835,0.992,cross-task
+QA,Dialogue,45,0.5,A_median_shift,0.536,0.5349284752068766,0.548,cross-task
+QA,Dialogue,45,0.5,A_mean_shift,0.508,0.5078031212484995,0.48,cross-task
+QA,Dialogue,45,0.5,B_quantile,0.524,0.5239314461282425,0.512,cross-task
+QA,Dialogue,45,0.5,E3_learned,0.544,0.47610294117647056,0.86,cross-task
+QA,Dialogue,45,0.5,Oracle,0.544,0.47610294117647056,0.86,cross-task
+QA,Dialogue,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,45,0.7,B1_source,0.708,0.43968560989837585,0.992,cross-task
+QA,Dialogue,45,0.7,A_median_shift,0.616,0.5925297113752122,0.54,cross-task
+QA,Dialogue,45,0.7,A_mean_shift,0.592,0.575,0.5,cross-task
+QA,Dialogue,45,0.7,B_quantile,0.596,0.5769881556683587,0.512,cross-task
+QA,Dialogue,45,0.7,E3_learned,0.692,0.57542071946889,0.824,cross-task
+QA,Dialogue,45,0.7,Oracle,0.74,0.5393338058114813,0.96,cross-task
+QA,Dialogue,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Dialogue,46,0.3,B1_source,0.308,0.24349757744310926,0.992,cross-task
+QA,Dialogue,46,0.3,A_median_shift,0.56,0.49777193366936956,0.348,cross-task
+QA,Dialogue,46,0.3,A_mean_shift,0.56,0.49777193366936956,0.348,cross-task
+QA,Dialogue,46,0.3,B_quantile,0.508,0.48102141736004456,0.472,cross-task
+QA,Dialogue,46,0.3,E3_learned,0.412,0.410405737113154,0.752,cross-task
+QA,Dialogue,46,0.3,Oracle,0.7,0.4582647135303805,0.032,cross-task
+QA,Dialogue,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Dialogue,46,0.5,B1_source,0.508,0.35086867492769835,0.992,cross-task
+QA,Dialogue,46,0.5,A_median_shift,0.516,0.5051610475863311,0.352,cross-task
+QA,Dialogue,46,0.5,A_mean_shift,0.512,0.4991789819376027,0.34,cross-task
+QA,Dialogue,46,0.5,B_quantile,0.524,0.5236265231941842,0.472,cross-task
+QA,Dialogue,46,0.5,E3_learned,0.532,0.4771089937253079,0.824,cross-task
+QA,Dialogue,46,0.5,Oracle,0.564,0.5602781946394282,0.592,cross-task
+QA,Dialogue,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,46,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Dialogue,46,0.7,A_median_shift,0.46,0.45957630782533504,0.328,cross-task
+QA,Dialogue,46,0.7,A_mean_shift,0.448,0.4478586518148646,0.316,cross-task
+QA,Dialogue,46,0.7,B_quantile,0.508,0.493000939803136,0.472,cross-task
+QA,Dialogue,46,0.7,E3_learned,0.476,0.4715270045666522,0.392,cross-task
+QA,Dialogue,46,0.7,Oracle,0.712,0.5035304501323918,0.948,cross-task
+QA,Summarization,42,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,42,0.3,B1_source,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,42,0.3,A_median_shift,0.64,0.6295442571127503,0.532,cross-task
+QA,Summarization,42,0.3,A_mean_shift,0.66,0.6475427509910268,0.512,cross-task
+QA,Summarization,42,0.3,B_quantile,0.664,0.6511396106053557,0.508,cross-task
+QA,Summarization,42,0.3,E3_learned,0.36,0.33333333333333337,0.9,cross-task
+QA,Summarization,42,0.3,Oracle,0.756,0.6746666666666667,0.2,cross-task
+QA,Summarization,42,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,42,0.5,B1_source,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,42,0.5,A_median_shift,0.732,0.7300955542306515,0.584,cross-task
+QA,Summarization,42,0.5,A_mean_shift,0.732,0.7300955542306515,0.584,cross-task
+QA,Summarization,42,0.5,B_quantile,0.728,0.7279825908858166,0.508,cross-task
+QA,Summarization,42,0.5,E3_learned,0.668,0.6547363516863841,0.696,cross-task
+QA,Summarization,42,0.5,Oracle,0.744,0.7434088139072423,0.548,cross-task
+QA,Summarization,42,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,42,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,42,0.7,A_median_shift,0.676,0.6475747924607111,0.584,cross-task
+QA,Summarization,42,0.7,A_mean_shift,0.652,0.6299698872046139,0.544,cross-task
+QA,Summarization,42,0.7,B_quantile,0.624,0.606997123553415,0.508,cross-task
+QA,Summarization,42,0.7,E3_learned,0.708,0.6363020387014489,0.744,cross-task
+QA,Summarization,42,0.7,Oracle,0.744,0.6491228070175439,0.82,cross-task
+QA,Summarization,43,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,43,0.3,B1_source,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,43,0.3,A_median_shift,0.568,0.5639816549318519,0.604,cross-task
+QA,Summarization,43,0.3,A_mean_shift,0.62,0.6006725514922235,0.48,cross-task
+QA,Summarization,43,0.3,B_quantile,0.612,0.5977840805427013,0.512,cross-task
+QA,Summarization,43,0.3,E3_learned,0.568,0.5639816549318519,0.604,cross-task
+QA,Summarization,43,0.3,Oracle,0.716,0.572031344183243,0.12,cross-task
+QA,Summarization,43,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,43,0.5,B1_source,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,43,0.5,A_median_shift,0.692,0.689370834745284,0.592,cross-task
+QA,Summarization,43,0.5,A_mean_shift,0.688,0.6875,0.46,cross-task
+QA,Summarization,43,0.5,B_quantile,0.692,0.6919556416123922,0.512,cross-task
+QA,Summarization,43,0.5,E3_learned,0.692,0.689370834745284,0.592,cross-task
+QA,Summarization,43,0.5,Oracle,0.692,0.6871902370854255,0.624,cross-task
+QA,Summarization,43,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,43,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,43,0.7,A_median_shift,0.656,0.6248865936213275,0.588,cross-task
+QA,Summarization,43,0.7,A_mean_shift,0.624,0.6119807146159435,0.476,cross-task
+QA,Summarization,43,0.7,B_quantile,0.636,0.6188705164932737,0.512,cross-task
+QA,Summarization,43,0.7,E3_learned,0.672,0.6386009449263099,0.604,cross-task
+QA,Summarization,43,0.7,Oracle,0.744,0.6220710506424793,0.868,cross-task
+QA,Summarization,44,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,44,0.3,B1_source,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,44,0.3,A_median_shift,0.616,0.6124281377172017,0.604,cross-task
+QA,Summarization,44,0.3,A_mean_shift,0.672,0.6583333333333333,0.5,cross-task
+QA,Summarization,44,0.3,B_quantile,0.66,0.6475427509910268,0.512,cross-task
+QA,Summarization,44,0.3,E3_learned,0.308,0.24349757744310926,0.992,cross-task
+QA,Summarization,44,0.3,Oracle,0.78,0.7259809880627355,0.256,cross-task
+QA,Summarization,44,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,44,0.5,B1_source,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,44,0.5,A_median_shift,0.72,0.719551282051282,0.54,cross-task
+QA,Summarization,44,0.5,A_mean_shift,0.728,0.7279303501696435,0.516,cross-task
+QA,Summarization,44,0.5,B_quantile,0.724,0.7239602502760398,0.512,cross-task
+QA,Summarization,44,0.5,E3_learned,0.504,0.3421611068669892,0.996,cross-task
+QA,Summarization,44,0.5,Oracle,0.752,0.7507076685537828,0.428,cross-task
+QA,Summarization,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,44,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,44,0.7,A_median_shift,0.7,0.6752628206238418,0.576,cross-task
+QA,Summarization,44,0.7,A_mean_shift,0.676,0.6607528773181887,0.512,cross-task
+QA,Summarization,44,0.7,B_quantile,0.676,0.6607528773181887,0.512,cross-task
+QA,Summarization,44,0.7,E3_learned,0.712,0.45315348158950053,0.988,cross-task
+QA,Summarization,44,0.7,Oracle,0.768,0.6663291605301914,0.852,cross-task
+QA,Summarization,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,45,0.3,B1_source,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,45,0.3,A_median_shift,0.544,0.5332154088050314,0.548,cross-task
+QA,Summarization,45,0.3,A_mean_shift,0.58,0.5552279774309968,0.464,cross-task
+QA,Summarization,45,0.3,B_quantile,0.556,0.539732298352988,0.512,cross-task
+QA,Summarization,45,0.3,E3_learned,0.316,0.2559912285281679,0.984,cross-task
+QA,Summarization,45,0.3,Oracle,0.712,0.49443882709807885,0.044,cross-task
+QA,Summarization,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,45,0.5,B1_source,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,45,0.5,A_median_shift,0.596,0.5952163388319787,0.544,cross-task
+QA,Summarization,45,0.5,A_mean_shift,0.596,0.5959418156214495,0.488,cross-task
+QA,Summarization,45,0.5,B_quantile,0.596,0.5959418156214495,0.512,cross-task
+QA,Summarization,45,0.5,E3_learned,0.516,0.36793497565766103,0.984,cross-task
+QA,Summarization,45,0.5,Oracle,0.6,0.599589980139663,0.532,cross-task
+QA,Summarization,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,45,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,45,0.7,A_median_shift,0.652,0.6299698872046139,0.544,cross-task
+QA,Summarization,45,0.7,A_mean_shift,0.608,0.594263381028087,0.484,cross-task
+QA,Summarization,45,0.7,B_quantile,0.636,0.6188705164932737,0.512,cross-task
+QA,Summarization,45,0.7,E3_learned,0.708,0.45127634625214225,0.984,cross-task
+QA,Summarization,45,0.7,Oracle,0.736,0.6534778225806452,0.788,cross-task
+QA,Summarization,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,46,0.3,B1_source,0.3,0.23076923076923078,1.0,cross-task
+QA,Summarization,46,0.3,A_median_shift,0.7,0.6628364891837946,0.368,cross-task
+QA,Summarization,46,0.3,A_mean_shift,0.724,0.6726693106131045,0.304,cross-task
+QA,Summarization,46,0.3,B_quantile,0.668,0.6497949401697862,0.472,cross-task
+QA,Summarization,46,0.3,E3_learned,0.324,0.27168985192463496,0.968,cross-task
+QA,Summarization,46,0.3,Oracle,0.752,0.6561363031324874,0.172,cross-task
+QA,Summarization,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,46,0.5,B1_source,0.5,0.3333333333333333,1.0,cross-task
+QA,Summarization,46,0.5,A_median_shift,0.696,0.6895627736749232,0.356,cross-task
+QA,Summarization,46,0.5,A_mean_shift,0.684,0.6752659530738749,0.336,cross-task
+QA,Summarization,46,0.5,B_quantile,0.708,0.7077708923796256,0.472,cross-task
+QA,Summarization,46,0.5,E3_learned,0.568,0.47759461342001397,0.916,cross-task
+QA,Summarization,46,0.5,Oracle,0.716,0.7131313131313131,0.4,cross-task
+QA,Summarization,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,46,0.7,B1_source,0.7,0.4117647058823529,1.0,cross-task
+QA,Summarization,46,0.7,A_median_shift,0.564,0.5639372069578019,0.312,cross-task
+QA,Summarization,46,0.7,A_mean_shift,0.564,0.5639372069578019,0.312,cross-task
+QA,Summarization,46,0.7,B_quantile,0.668,0.6578786829565877,0.472,cross-task
+QA,Summarization,46,0.7,E3_learned,0.732,0.5646523716699156,0.92,cross-task
+QA,Summarization,46,0.7,Oracle,0.76,0.6548232695139912,0.852,cross-task
+Dialogue,QA,42,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,QA,42,0.3,B1_source,0.42,0.4150489745203402,0.608,cross-task
+Dialogue,QA,42,0.3,A_median_shift,0.424,0.42366803278688525,0.676,cross-task
+Dialogue,QA,42,0.3,A_mean_shift,0.424,0.4221879815100154,0.644,cross-task
+Dialogue,QA,42,0.3,B_quantile,0.424,0.4221879815100154,0.644,cross-task
+Dialogue,QA,42,0.3,E3_learned,0.472,0.45000000000000007,0.5,cross-task
+Dialogue,QA,42,0.3,Oracle,0.704,0.42589374379344586,0.004,cross-task
+Dialogue,QA,42,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,QA,42,0.5,B1_source,0.484,0.47878787878787876,0.6,cross-task
+Dialogue,QA,42,0.5,A_median_shift,0.496,0.4798890429958391,0.676,cross-task
+Dialogue,QA,42,0.5,A_mean_shift,0.496,0.4827586206896552,0.66,cross-task
+Dialogue,QA,42,0.5,B_quantile,0.488,0.47715835566302855,0.644,cross-task
+Dialogue,QA,42,0.5,E3_learned,0.476,0.4759245331327711,0.512,cross-task
+Dialogue,QA,42,0.5,Oracle,0.528,0.4380952380952381,0.9,cross-task
+Dialogue,QA,42,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,QA,42,0.7,B1_source,0.484,0.432967032967033,0.6,cross-task
+Dialogue,QA,42,0.7,A_median_shift,0.556,0.47342454316021176,0.696,cross-task
+Dialogue,QA,42,0.7,A_mean_shift,0.528,0.45772058823529416,0.66,cross-task
+Dialogue,QA,42,0.7,B_quantile,0.512,0.4465011614401858,0.644,cross-task
+Dialogue,QA,42,0.7,E3_learned,0.472,0.4373977086743044,0.548,cross-task
+Dialogue,QA,42,0.7,Oracle,0.696,0.41037735849056606,0.996,cross-task
+Dialogue,QA,43,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,QA,43,0.3,B1_source,0.736,0.5604219948849105,0.068,cross-task
+Dialogue,QA,43,0.3,A_median_shift,0.704,0.6962233169129721,0.54,cross-task
+Dialogue,QA,43,0.3,A_mean_shift,0.704,0.6962233169129721,0.54,cross-task
+Dialogue,QA,43,0.3,B_quantile,0.704,0.6969994758909853,0.548,cross-task
+Dialogue,QA,43,0.3,E3_learned,0.752,0.6065590415270586,0.092,cross-task
+Dialogue,QA,43,0.3,Oracle,0.8,0.751984126984127,0.26,cross-task
+Dialogue,QA,43,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,QA,43,0.5,B1_source,0.544,0.43452380952380953,0.06,cross-task
+Dialogue,QA,43,0.5,A_median_shift,0.732,0.7312733631740226,0.552,cross-task
+Dialogue,QA,43,0.5,A_mean_shift,0.736,0.7342995169082125,0.58,cross-task
+Dialogue,QA,43,0.5,B_quantile,0.728,0.7273718647764449,0.548,cross-task
+Dialogue,QA,43,0.5,E3_learned,0.572,0.4844963481143165,0.088,cross-task
+Dialogue,QA,43,0.5,Oracle,0.752,0.7461346960167714,0.652,cross-task
+Dialogue,QA,43,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,QA,43,0.7,B1_source,0.404,0.3801893542321836,0.104,cross-task
+Dialogue,QA,43,0.7,A_median_shift,0.752,0.7388989960245267,0.524,cross-task
+Dialogue,QA,43,0.7,A_mean_shift,0.768,0.7494643721058816,0.572,cross-task
+Dialogue,QA,43,0.7,B_quantile,0.744,0.7272231314784505,0.548,cross-task
+Dialogue,QA,43,0.7,E3_learned,0.392,0.36450598702254333,0.092,cross-task
+Dialogue,QA,43,0.7,Oracle,0.876,0.8481910246616129,0.728,cross-task
+Dialogue,QA,44,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,QA,44,0.3,B1_source,0.748,0.6861236772354969,0.256,cross-task
+Dialogue,QA,44,0.3,A_median_shift,0.632,0.6279761904761905,0.596,cross-task
+Dialogue,QA,44,0.3,A_mean_shift,0.672,0.6642426624737945,0.548,cross-task
+Dialogue,QA,44,0.3,B_quantile,0.644,0.638440663644193,0.576,cross-task
+Dialogue,QA,44,0.3,E3_learned,0.732,0.677207993679058,0.288,cross-task
+Dialogue,QA,44,0.3,Oracle,0.768,0.6890013726835964,0.196,cross-task
+Dialogue,QA,44,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,QA,44,0.5,B1_source,0.636,0.6160402356078378,0.272,cross-task
+Dialogue,QA,44,0.5,A_median_shift,0.708,0.7045539168865649,0.608,cross-task
+Dialogue,QA,44,0.5,A_mean_shift,0.716,0.7146806834804134,0.568,cross-task
+Dialogue,QA,44,0.5,B_quantile,0.716,0.714350086097298,0.576,cross-task
+Dialogue,QA,44,0.5,E3_learned,0.712,0.7101449275362319,0.58,cross-task
+Dialogue,QA,44,0.5,Oracle,0.72,0.7191191576784797,0.556,cross-task
+Dialogue,QA,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,QA,44,0.7,B1_source,0.564,0.5638255302120848,0.32,cross-task
+Dialogue,QA,44,0.7,A_median_shift,0.728,0.7018799102132436,0.596,cross-task
+Dialogue,QA,44,0.7,A_mean_shift,0.704,0.6818244358833241,0.564,cross-task
+Dialogue,QA,44,0.7,B_quantile,0.708,0.6839224787405394,0.576,cross-task
+Dialogue,QA,44,0.7,E3_learned,0.752,0.7221026965002868,0.628,cross-task
+Dialogue,QA,44,0.7,Oracle,0.78,0.7097380253741741,0.792,cross-task
+Dialogue,QA,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,QA,45,0.3,B1_source,0.7,0.5815759523331325,0.168,cross-task
+Dialogue,QA,45,0.3,A_median_shift,0.704,0.6846017457719585,0.452,cross-task
+Dialogue,QA,45,0.3,A_mean_shift,0.7,0.6880147756202266,0.504,cross-task
+Dialogue,QA,45,0.3,B_quantile,0.696,0.674679816450928,0.444,cross-task
+Dialogue,QA,45,0.3,E3_learned,0.708,0.5826759049644417,0.152,cross-task
+Dialogue,QA,45,0.3,Oracle,0.732,0.5903744100168742,0.112,cross-task
+Dialogue,QA,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,QA,45,0.5,B1_source,0.584,0.5310583651973162,0.164,cross-task
+Dialogue,QA,45,0.5,A_median_shift,0.668,0.6670998379618488,0.448,cross-task
+Dialogue,QA,45,0.5,A_mean_shift,0.668,0.6675691696438584,0.464,cross-task
+Dialogue,QA,45,0.5,B_quantile,0.664,0.6629429892141756,0.444,cross-task
+Dialogue,QA,45,0.5,E3_learned,0.612,0.6051196039797431,0.368,cross-task
+Dialogue,QA,45,0.5,Oracle,0.724,0.7099621689785625,0.72,cross-task
+Dialogue,QA,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,QA,45,0.7,B1_source,0.432,0.428341384863124,0.22,cross-task
+Dialogue,QA,45,0.7,A_median_shift,0.544,0.5382072720202217,0.412,cross-task
+Dialogue,QA,45,0.7,A_mean_shift,0.548,0.5409415167617283,0.424,cross-task
+Dialogue,QA,45,0.7,B_quantile,0.552,0.54251356120515,0.444,cross-task
+Dialogue,QA,45,0.7,E3_learned,0.796,0.7250436695348386,0.808,cross-task
+Dialogue,QA,45,0.7,Oracle,0.808,0.712671200076621,0.876,cross-task
+Dialogue,QA,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,QA,46,0.3,B1_source,0.644,0.597467209407508,0.36,cross-task
+Dialogue,QA,46,0.3,A_median_shift,0.62,0.6006725514922235,0.48,cross-task
+Dialogue,QA,46,0.3,A_mean_shift,0.616,0.6000000000000001,0.5,cross-task
+Dialogue,QA,46,0.3,B_quantile,0.628,0.6076015594673507,0.472,cross-task
+Dialogue,QA,46,0.3,E3_learned,0.664,0.503968253968254,0.132,cross-task
+Dialogue,QA,46,0.3,Oracle,0.7,0.42433453071750943,0.008,cross-task
+Dialogue,QA,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,QA,46,0.5,B1_source,0.644,0.6397986109986886,0.392,cross-task
+Dialogue,QA,46,0.5,A_median_shift,0.652,0.6515484067351287,0.464,cross-task
+Dialogue,QA,46,0.5,A_mean_shift,0.656,0.6559119134498432,0.484,cross-task
+Dialogue,QA,46,0.5,B_quantile,0.644,0.6437206770107764,0.472,cross-task
+Dialogue,QA,46,0.5,E3_learned,0.62,0.6006725514922235,0.28,cross-task
+Dialogue,QA,46,0.5,Oracle,0.684,0.6713755636533054,0.696,cross-task
+Dialogue,QA,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,QA,46,0.7,B1_source,0.58,0.5683914566171755,0.464,cross-task
+Dialogue,QA,46,0.7,A_median_shift,0.588,0.5754398113798618,0.472,cross-task
+Dialogue,QA,46,0.7,A_mean_shift,0.54,0.5345712389308899,0.408,cross-task
+Dialogue,QA,46,0.7,B_quantile,0.588,0.5754398113798618,0.472,cross-task
+Dialogue,QA,46,0.7,E3_learned,0.564,0.5562684209669277,0.432,cross-task
+Dialogue,QA,46,0.7,Oracle,0.776,0.6551384372844615,0.892,cross-task
+Dialogue,Dialogue,42,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Dialogue,Dialogue,42,0.3,B1_source,0.624,0.6215780998389695,0.62,same task
+Dialogue,Dialogue,42,0.3,A_median_shift,0.608,0.6063877642825011,0.636,same task
+Dialogue,Dialogue,42,0.3,A_mean_shift,0.568,0.5679723502304148,0.692,same task
+Dialogue,Dialogue,42,0.3,B_quantile,0.6,0.5987416538263997,0.644,same task
+Dialogue,Dialogue,42,0.3,E3_learned,0.508,0.5057144234942373,0.768,same task
+Dialogue,Dialogue,42,0.3,Oracle,0.72,0.6324764784946236,0.212,same task
+Dialogue,Dialogue,42,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Dialogue,Dialogue,42,0.5,B1_source,0.672,0.6665365345826013,0.628,same task
+Dialogue,Dialogue,42,0.5,A_median_shift,0.664,0.6568851709038624,0.644,same task
+Dialogue,Dialogue,42,0.5,A_mean_shift,0.664,0.6568851709038624,0.644,same task
+Dialogue,Dialogue,42,0.5,B_quantile,0.664,0.6568851709038624,0.644,same task
+Dialogue,Dialogue,42,0.5,E3_learned,0.624,0.5735336817653891,0.844,same task
+Dialogue,Dialogue,42,0.5,Oracle,0.684,0.6808080808080808,0.6,same task
+Dialogue,Dialogue,42,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Dialogue,Dialogue,42,0.7,B1_source,0.728,0.67107808993112,0.716,same task
+Dialogue,Dialogue,42,0.7,A_median_shift,0.708,0.6698326549072817,0.64,same task
+Dialogue,Dialogue,42,0.7,A_mean_shift,0.72,0.673896839594514,0.676,same task
+Dialogue,Dialogue,42,0.7,B_quantile,0.712,0.6733449477351916,0.644,same task
+Dialogue,Dialogue,42,0.7,E3_learned,0.764,0.628454117232172,0.904,same task
+Dialogue,Dialogue,42,0.7,Oracle,0.772,0.6296296296296297,0.92,same task
+Dialogue,Dialogue,43,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Dialogue,Dialogue,43,0.3,B1_source,0.7,0.6835496447317344,0.472,same task
+Dialogue,Dialogue,43,0.3,A_median_shift,0.632,0.6258702583121869,0.572,same task
+Dialogue,Dialogue,43,0.3,A_mean_shift,0.632,0.6258702583121869,0.572,same task
+Dialogue,Dialogue,43,0.3,B_quantile,0.656,0.6478642557651991,0.548,same task
+Dialogue,Dialogue,43,0.3,E3_learned,0.352,0.30953355155482815,0.948,same task
+Dialogue,Dialogue,43,0.3,Oracle,0.796,0.7120271033314511,0.16,same task
+Dialogue,Dialogue,43,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Dialogue,Dialogue,43,0.5,B1_source,0.712,0.7115384615384615,0.54,same task
+Dialogue,Dialogue,43,0.5,A_median_shift,0.724,0.7227178473260356,0.568,same task
+Dialogue,Dialogue,43,0.5,A_mean_shift,0.724,0.7223965625452614,0.576,same task
+Dialogue,Dialogue,43,0.5,B_quantile,0.72,0.7193533902110463,0.548,same task
+Dialogue,Dialogue,43,0.5,E3_learned,0.56,0.45436507936507936,0.94,same task
+Dialogue,Dialogue,43,0.5,Oracle,0.728,0.7268813058286743,0.564,same task
+Dialogue,Dialogue,43,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Dialogue,Dialogue,43,0.7,B1_source,0.708,0.6807822147592311,0.592,same task
+Dialogue,Dialogue,43,0.7,A_median_shift,0.708,0.6839224787405394,0.576,same task
+Dialogue,Dialogue,43,0.7,A_mean_shift,0.684,0.6625719704088432,0.552,same task
+Dialogue,Dialogue,43,0.7,B_quantile,0.68,0.6590289143480633,0.548,same task
+Dialogue,Dialogue,43,0.7,E3_learned,0.744,0.5506122907538479,0.956,same task
+Dialogue,Dialogue,43,0.7,Oracle,0.752,0.5799457994579946,0.94,same task
+Dialogue,Dialogue,44,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Dialogue,Dialogue,44,0.3,B1_source,0.656,0.6439454160042395,0.516,same task
+Dialogue,Dialogue,44,0.3,A_median_shift,0.62,0.614065876923577,0.576,same task
+Dialogue,Dialogue,44,0.3,A_mean_shift,0.608,0.603713768115942,0.596,same task
+Dialogue,Dialogue,44,0.3,B_quantile,0.62,0.614065876923577,0.576,same task
+Dialogue,Dialogue,44,0.3,E3_learned,0.556,0.5551387486173232,0.656,same task
+Dialogue,Dialogue,44,0.3,Oracle,0.772,0.6857010520743732,0.176,same task
+Dialogue,Dialogue,44,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Dialogue,Dialogue,44,0.5,B1_source,0.692,0.6898113085934352,0.584,same task
+Dialogue,Dialogue,44,0.5,A_median_shift,0.688,0.6845885093167702,0.604,same task
+Dialogue,Dialogue,44,0.5,A_mean_shift,0.688,0.6845885093167702,0.604,same task
+Dialogue,Dialogue,44,0.5,B_quantile,0.692,0.6902106567534076,0.576,same task
+Dialogue,Dialogue,44,0.5,E3_learned,0.648,0.6121571116282349,0.804,same task
+Dialogue,Dialogue,44,0.5,Oracle,0.732,0.7300955542306515,0.416,same task
+Dialogue,Dialogue,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Dialogue,Dialogue,44,0.7,B1_source,0.724,0.6750861727976494,0.688,same task
+Dialogue,Dialogue,44,0.7,A_median_shift,0.676,0.6475747924607111,0.584,same task
+Dialogue,Dialogue,44,0.7,A_mean_shift,0.66,0.6353496353496353,0.56,same task
+Dialogue,Dialogue,44,0.7,B_quantile,0.668,0.6406241881570516,0.576,same task
+Dialogue,Dialogue,44,0.7,E3_learned,0.724,0.5016035364479501,0.968,same task
+Dialogue,Dialogue,44,0.7,Oracle,0.768,0.6704845014089629,0.844,same task
+Dialogue,Dialogue,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Dialogue,Dialogue,45,0.3,B1_source,0.804,0.7783808231569426,0.36,same task
+Dialogue,Dialogue,45,0.3,A_median_shift,0.764,0.749060038449106,0.456,same task
+Dialogue,Dialogue,45,0.3,A_mean_shift,0.756,0.7416086345075315,0.464,same task
+Dialogue,Dialogue,45,0.3,B_quantile,0.76,0.7431682761454694,0.444,same task
+Dialogue,Dialogue,45,0.3,E3_learned,0.688,0.68062106918239,0.548,same task
+Dialogue,Dialogue,45,0.3,Oracle,0.816,0.7886029411764706,0.34,same task
+Dialogue,Dialogue,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Dialogue,Dialogue,45,0.5,B1_source,0.728,0.7273718647764449,0.452,same task
+Dialogue,Dialogue,45,0.5,A_median_shift,0.728,0.7273718647764449,0.452,same task
+Dialogue,Dialogue,45,0.5,A_mean_shift,0.728,0.7279303501696435,0.484,same task
+Dialogue,Dialogue,45,0.5,B_quantile,0.728,0.7271443246019518,0.444,same task
+Dialogue,Dialogue,45,0.5,E3_learned,0.632,0.6061913567563866,0.756,same task
+Dialogue,Dialogue,45,0.5,Oracle,0.736,0.7357293868921776,0.532,same task
+Dialogue,Dialogue,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Dialogue,Dialogue,45,0.7,B1_source,0.704,0.6871617965367965,0.532,same task
+Dialogue,Dialogue,45,0.7,A_median_shift,0.632,0.6242075681328018,0.444,same task
+Dialogue,Dialogue,45,0.7,A_mean_shift,0.66,0.6486151302190988,0.48,same task
+Dialogue,Dialogue,45,0.7,B_quantile,0.632,0.6242075681328018,0.444,same task
+Dialogue,Dialogue,45,0.7,E3_learned,0.772,0.6857010520743732,0.824,same task
+Dialogue,Dialogue,45,0.7,Oracle,0.784,0.6519183168316831,0.916,same task
+Dialogue,Dialogue,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Dialogue,Dialogue,46,0.3,B1_source,0.748,0.7150610583446404,0.36,same task
+Dialogue,Dialogue,46,0.3,A_median_shift,0.648,0.6294050266154572,0.476,same task
+Dialogue,Dialogue,46,0.3,A_mean_shift,0.68,0.6575577015272926,0.444,same task
+Dialogue,Dialogue,46,0.3,B_quantile,0.652,0.632917587888812,0.472,same task
+Dialogue,Dialogue,46,0.3,E3_learned,0.356,0.31523163034417057,0.944,same task
+Dialogue,Dialogue,46,0.3,Oracle,0.796,0.7335924277565349,0.216,same task
+Dialogue,Dialogue,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Dialogue,Dialogue,46,0.5,B1_source,0.744,0.7439344472184879,0.484,same task
+Dialogue,Dialogue,46,0.5,A_median_shift,0.748,0.7478022769851563,0.472,same task
+Dialogue,Dialogue,46,0.5,A_mean_shift,0.748,0.7475111816476698,0.456,same task
+Dialogue,Dialogue,46,0.5,B_quantile,0.748,0.7478022769851563,0.472,same task
+Dialogue,Dialogue,46,0.5,E3_learned,0.556,0.4517868784448527,0.936,same task
+Dialogue,Dialogue,46,0.5,Oracle,0.752,0.7518570696721312,0.476,same task
+Dialogue,Dialogue,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Dialogue,Dialogue,46,0.7,B1_source,0.728,0.7113752122241086,0.54,same task
+Dialogue,Dialogue,46,0.7,A_median_shift,0.684,0.6752659530738749,0.464,same task
+Dialogue,Dialogue,46,0.7,A_mean_shift,0.672,0.6658189880020866,0.436,same task
+Dialogue,Dialogue,46,0.7,B_quantile,0.692,0.6826103444296054,0.472,same task
+Dialogue,Dialogue,46,0.7,E3_learned,0.728,0.5392953929539295,0.94,same task
+Dialogue,Dialogue,46,0.7,Oracle,0.788,0.7202930062696586,0.792,same task
+Dialogue,Summarization,42,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,Summarization,42,0.3,B1_source,0.696,0.5627761413843888,0.148,cross-task
+Dialogue,Summarization,42,0.3,A_median_shift,0.46,0.4574914404205044,0.768,cross-task
+Dialogue,Summarization,42,0.3,A_mean_shift,0.504,0.504,0.7,cross-task
+Dialogue,Summarization,42,0.3,B_quantile,0.552,0.5505906522855676,0.644,cross-task
+Dialogue,Summarization,42,0.3,E3_learned,0.664,0.5394736842105263,0.18,cross-task
+Dialogue,Summarization,42,0.3,Oracle,0.708,0.45127634625214225,0.016,cross-task
+Dialogue,Summarization,42,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,Summarization,42,0.5,B1_source,0.56,0.5098039215686274,0.18,cross-task
+Dialogue,Summarization,42,0.5,A_median_shift,0.54,0.5108797359601218,0.744,cross-task
+Dialogue,Summarization,42,0.5,A_mean_shift,0.576,0.5624463377584044,0.676,cross-task
+Dialogue,Summarization,42,0.5,B_quantile,0.576,0.5670217632834456,0.644,cross-task
+Dialogue,Summarization,42,0.5,E3_learned,0.508,0.3638676844783715,0.024,cross-task
+Dialogue,Summarization,42,0.5,Oracle,0.624,0.6239037193521542,0.484,cross-task
+Dialogue,Summarization,42,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,Summarization,42,0.7,B1_source,0.436,0.4303030303030303,0.2,cross-task
+Dialogue,Summarization,42,0.7,A_median_shift,0.68,0.5841995841995842,0.78,cross-task
+Dialogue,Summarization,42,0.7,A_mean_shift,0.672,0.6124470659407139,0.692,cross-task
+Dialogue,Summarization,42,0.7,B_quantile,0.648,0.6007549361207898,0.644,cross-task
+Dialogue,Summarization,42,0.7,E3_learned,0.336,0.29822781385281383,0.068,cross-task
+Dialogue,Summarization,42,0.7,Oracle,0.736,0.5604219948849105,0.932,cross-task
+Dialogue,Summarization,43,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,Summarization,43,0.3,B1_source,0.364,0.3291252468312771,0.928,cross-task
+Dialogue,Summarization,43,0.3,A_median_shift,0.636,0.6310352097828379,0.584,cross-task
+Dialogue,Summarization,43,0.3,A_mean_shift,0.684,0.6724220862151897,0.512,cross-task
+Dialogue,Summarization,43,0.3,B_quantile,0.672,0.6642426624737945,0.548,cross-task
+Dialogue,Summarization,43,0.3,E3_learned,0.312,0.2534722222222222,0.98,cross-task
+Dialogue,Summarization,43,0.3,Oracle,0.768,0.6954805107526882,0.212,cross-task
+Dialogue,Summarization,43,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,Summarization,43,0.5,B1_source,0.54,0.4165398274987316,0.96,cross-task
+Dialogue,Summarization,43,0.5,A_median_shift,0.772,0.7709408303997686,0.568,cross-task
+Dialogue,Summarization,43,0.5,A_mean_shift,0.764,0.76390556222489,0.48,cross-task
+Dialogue,Summarization,43,0.5,B_quantile,0.776,0.775482712168837,0.548,cross-task
+Dialogue,Summarization,43,0.5,E3_learned,0.56,0.45436507936507936,0.94,cross-task
+Dialogue,Summarization,43,0.5,Oracle,0.78,0.779205138498595,0.56,cross-task
+Dialogue,Summarization,43,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,Summarization,43,0.7,B1_source,0.72,0.48943867429104915,0.972,cross-task
+Dialogue,Summarization,43,0.7,A_median_shift,0.756,0.7345933622234985,0.584,cross-task
+Dialogue,Summarization,43,0.7,A_mean_shift,0.728,0.7166666666666667,0.5,cross-task
+Dialogue,Summarization,43,0.7,B_quantile,0.76,0.7442716857610474,0.548,cross-task
+Dialogue,Summarization,43,0.7,E3_learned,0.708,0.43968560989837585,0.992,cross-task
+Dialogue,Summarization,43,0.7,Oracle,0.808,0.7337829443606354,0.828,cross-task
+Dialogue,Summarization,44,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,Summarization,44,0.3,B1_source,0.46,0.4515672987861356,0.824,cross-task
+Dialogue,Summarization,44,0.3,A_median_shift,0.584,0.5838934767300429,0.684,cross-task
+Dialogue,Summarization,44,0.3,A_mean_shift,0.66,0.6486151302190988,0.52,cross-task
+Dialogue,Summarization,44,0.3,B_quantile,0.62,0.614065876923577,0.576,cross-task
+Dialogue,Summarization,44,0.3,E3_learned,0.304,0.23716329966329966,0.996,cross-task
+Dialogue,Summarization,44,0.3,Oracle,0.76,0.6782772820864791,0.196,cross-task
+Dialogue,Summarization,44,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,Summarization,44,0.5,B1_source,0.6,0.5373454733881117,0.868,cross-task
+Dialogue,Summarization,44,0.5,A_median_shift,0.672,0.6615150914734826,0.676,cross-task
+Dialogue,Summarization,44,0.5,A_mean_shift,0.728,0.727843237704918,0.524,cross-task
+Dialogue,Summarization,44,0.5,B_quantile,0.7,0.6982571332013712,0.576,cross-task
+Dialogue,Summarization,44,0.5,E3_learned,0.504,0.3421611068669892,0.996,cross-task
+Dialogue,Summarization,44,0.5,Oracle,0.74,0.7399625546078635,0.512,cross-task
+Dialogue,Summarization,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,Summarization,44,0.7,B1_source,0.744,0.6,0.9,cross-task
+Dialogue,Summarization,44,0.7,A_median_shift,0.764,0.7221751332617581,0.688,cross-task
+Dialogue,Summarization,44,0.7,A_mean_shift,0.68,0.6666666666666666,0.5,cross-task
+Dialogue,Summarization,44,0.7,B_quantile,0.708,0.6839224787405394,0.576,cross-task
+Dialogue,Summarization,44,0.7,E3_learned,0.704,0.42589374379344586,0.996,cross-task
+Dialogue,Summarization,44,0.7,Oracle,0.764,0.6443640747438215,0.88,cross-task
+Dialogue,Summarization,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,Summarization,45,0.3,B1_source,0.612,0.6042431660546717,0.56,cross-task
+Dialogue,Summarization,45,0.3,A_median_shift,0.664,0.625668449197861,0.38,cross-task
+Dialogue,Summarization,45,0.3,A_mean_shift,0.712,0.6294466403162056,0.228,cross-task
+Dialogue,Summarization,45,0.3,B_quantile,0.656,0.6318745291418395,0.444,cross-task
+Dialogue,Summarization,45,0.3,E3_learned,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,Summarization,45,0.3,Oracle,0.728,0.5616749174917491,0.084,cross-task
+Dialogue,Summarization,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,Summarization,45,0.5,B1_source,0.704,0.6962233169129721,0.66,cross-task
+Dialogue,Summarization,45,0.5,A_median_shift,0.672,0.6642426624737945,0.348,cross-task
+Dialogue,Summarization,45,0.5,A_mean_shift,0.628,0.6027745980762331,0.248,cross-task
+Dialogue,Summarization,45,0.5,B_quantile,0.688,0.6870184899845917,0.444,cross-task
+Dialogue,Summarization,45,0.5,E3_learned,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,Summarization,45,0.5,Oracle,0.712,0.7051886792452831,0.652,cross-task
+Dialogue,Summarization,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,Summarization,45,0.7,B1_source,0.76,0.7097747852333411,0.716,cross-task
+Dialogue,Summarization,45,0.7,A_median_shift,0.572,0.5700117342592146,0.368,cross-task
+Dialogue,Summarization,45,0.7,A_mean_shift,0.496,0.4939271255060729,0.236,cross-task
+Dialogue,Summarization,45,0.7,B_quantile,0.608,0.5996993660545062,0.444,cross-task
+Dialogue,Summarization,45,0.7,E3_learned,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,Summarization,45,0.7,Oracle,0.764,0.7086074398941109,0.736,cross-task
+Dialogue,Summarization,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,Summarization,46,0.3,B1_source,0.308,0.24349757744310926,0.992,cross-task
+Dialogue,Summarization,46,0.3,A_median_shift,0.608,0.5823104200763776,0.452,cross-task
+Dialogue,Summarization,46,0.3,A_mean_shift,0.712,0.6363930187459599,0.244,cross-task
+Dialogue,Summarization,46,0.3,B_quantile,0.612,0.5907242071863765,0.472,cross-task
+Dialogue,Summarization,46,0.3,E3_learned,0.3,0.23076923076923078,1.0,cross-task
+Dialogue,Summarization,46,0.3,Oracle,0.74,0.6236596493665902,0.144,cross-task
+Dialogue,Summarization,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,Summarization,46,0.5,B1_source,0.504,0.3489583333333333,0.988,cross-task
+Dialogue,Summarization,46,0.5,A_median_shift,0.644,0.6435380252807639,0.464,cross-task
+Dialogue,Summarization,46,0.5,A_mean_shift,0.636,0.6096096096096096,0.24,cross-task
+Dialogue,Summarization,46,0.5,B_quantile,0.644,0.6437206770107764,0.472,cross-task
+Dialogue,Summarization,46,0.5,E3_learned,0.5,0.3333333333333333,1.0,cross-task
+Dialogue,Summarization,46,0.5,Oracle,0.676,0.6670448379618211,0.336,cross-task
+Dialogue,Summarization,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,Summarization,46,0.7,B1_source,0.708,0.43968560989837585,0.992,cross-task
+Dialogue,Summarization,46,0.7,A_median_shift,0.584,0.57416142557652,0.452,cross-task
+Dialogue,Summarization,46,0.7,A_mean_shift,0.468,0.46792338096685926,0.288,cross-task
+Dialogue,Summarization,46,0.7,B_quantile,0.588,0.5754398113798618,0.472,cross-task
+Dialogue,Summarization,46,0.7,E3_learned,0.7,0.4117647058823529,1.0,cross-task
+Dialogue,Summarization,46,0.7,Oracle,0.724,0.5109851169383416,0.96,cross-task
+Summarization,QA,42,0.3,B0_fixed_0.5,0.488,0.4824016563146998,0.804,cross-task
+Summarization,QA,42,0.3,B1_source,0.696,0.41037735849056606,0.004,cross-task
+Summarization,QA,42,0.3,A_median_shift,0.724,0.7110117103080866,0.488,cross-task
+Summarization,QA,42,0.3,A_mean_shift,0.744,0.7294372294372294,0.468,cross-task
+Summarization,QA,42,0.3,B_quantile,0.72,0.7073382834972239,0.492,cross-task
+Summarization,QA,42,0.3,E3_learned,0.752,0.7295694047037476,0.412,cross-task
+Summarization,QA,42,0.3,Oracle,0.8,0.7654080024022221,0.316,cross-task
+Summarization,QA,42,0.5,B0_fixed_0.5,0.628,0.5711835334476845,0.864,cross-task
+Summarization,QA,42,0.5,B1_source,0.5,0.3403136940322138,0.008,cross-task
+Summarization,QA,42,0.5,A_median_shift,0.712,0.7119815668202765,0.492,cross-task
+Summarization,QA,42,0.5,A_mean_shift,0.708,0.707957945944216,0.488,cross-task
+Summarization,QA,42,0.5,B_quantile,0.712,0.7119815668202765,0.492,cross-task
+Summarization,QA,42,0.5,E3_learned,0.696,0.6944158517756047,0.428,cross-task
+Summarization,QA,42,0.5,Oracle,0.736,0.7342995169082125,0.58,cross-task
+Summarization,QA,42,0.7,B0_fixed_0.5,0.756,0.5902630376958006,0.936,cross-task
+Summarization,QA,42,0.7,B1_source,0.308,0.24349757744310926,0.008,cross-task
+Summarization,QA,42,0.7,A_median_shift,0.696,0.684364409595322,0.492,cross-task
+Summarization,QA,42,0.7,A_mean_shift,0.684,0.673418768085986,0.48,cross-task
+Summarization,QA,42,0.7,B_quantile,0.696,0.684364409595322,0.492,cross-task
+Summarization,QA,42,0.7,E3_learned,0.64,0.635426793700175,0.412,cross-task
+Summarization,QA,42,0.7,Oracle,0.784,0.6573256168138897,0.908,cross-task
+Summarization,QA,43,0.3,B0_fixed_0.5,0.528,0.5277279713114754,0.724,cross-task
+Summarization,QA,43,0.3,B1_source,0.704,0.43796330052254223,0.012,cross-task
+Summarization,QA,43,0.3,A_median_shift,0.632,0.6095076400679118,0.46,cross-task
+Summarization,QA,43,0.3,A_mean_shift,0.62,0.6048187157856204,0.504,cross-task
+Summarization,QA,43,0.3,B_quantile,0.628,0.6044505690807942,0.456,cross-task
+Summarization,QA,43,0.3,E3_learned,0.624,0.6108240593534711,0.516,cross-task
+Summarization,QA,43,0.3,Oracle,0.724,0.5587219564605663,0.088,cross-task
+Summarization,QA,43,0.5,B0_fixed_0.5,0.656,0.6248865936213275,0.788,cross-task
+Summarization,QA,43,0.5,B1_source,0.516,0.36793497565766103,0.016,cross-task
+Summarization,QA,43,0.5,A_median_shift,0.676,0.6753715192612899,0.456,cross-task
+Summarization,QA,43,0.5,A_mean_shift,0.688,0.6878201844262295,0.476,cross-task
+Summarization,QA,43,0.5,B_quantile,0.676,0.6753715192612899,0.456,cross-task
+Summarization,QA,43,0.5,E3_learned,0.692,0.6865382423344352,0.632,cross-task
+Summarization,QA,43,0.5,Oracle,0.704,0.7016898864809081,0.588,cross-task
+Summarization,QA,43,0.7,B0_fixed_0.5,0.748,0.6254548048797888,0.872,cross-task
+Summarization,QA,43,0.7,B1_source,0.316,0.2595992310223592,0.024,cross-task
+Summarization,QA,43,0.7,A_median_shift,0.596,0.585923022679939,0.456,cross-task
+Summarization,QA,43,0.7,A_mean_shift,0.584,0.5787154060535356,0.412,cross-task
+Summarization,QA,43,0.7,B_quantile,0.596,0.585923022679939,0.456,cross-task
+Summarization,QA,43,0.7,E3_learned,0.736,0.6422066094197242,0.812,cross-task
+Summarization,QA,43,0.7,Oracle,0.756,0.5971044358141133,0.928,cross-task
+Summarization,QA,44,0.3,B0_fixed_0.5,0.312,0.24977318724265474,0.988,cross-task
+Summarization,QA,44,0.3,B1_source,0.712,0.48489010989010983,0.036,cross-task
+Summarization,QA,44,0.3,A_median_shift,0.704,0.6969994758909853,0.548,cross-task
+Summarization,QA,44,0.3,A_mean_shift,0.692,0.6834870681859287,0.536,cross-task
+Summarization,QA,44,0.3,B_quantile,0.696,0.6880131362889983,0.54,cross-task
+Summarization,QA,44,0.3,E3_learned,0.724,0.7077212423117979,0.464,cross-task
+Summarization,QA,44,0.3,Oracle,0.8,0.7561641697877652,0.276,cross-task
+Summarization,QA,44,0.5,B0_fixed_0.5,0.504,0.3421611068669892,0.996,cross-task
+Summarization,QA,44,0.5,B1_source,0.544,0.43937367220080253,0.068,cross-task
+Summarization,QA,44,0.5,A_median_shift,0.764,0.763542217733532,0.544,cross-task
+Summarization,QA,44,0.5,A_mean_shift,0.764,0.763542217733532,0.544,cross-task
+Summarization,QA,44,0.5,B_quantile,0.768,0.7676282051282051,0.54,cross-task
+Summarization,QA,44,0.5,E3_learned,0.756,0.7559648589396872,0.488,cross-task
+Summarization,QA,44,0.5,Oracle,0.784,0.781638198757764,0.604,cross-task
+Summarization,QA,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,QA,44,0.7,B1_source,0.368,0.33461357051411633,0.076,cross-task
+Summarization,QA,44,0.7,A_median_shift,0.752,0.7346072186836519,0.556,cross-task
+Summarization,QA,44,0.7,A_mean_shift,0.748,0.7309118245032546,0.552,cross-task
+Summarization,QA,44,0.7,B_quantile,0.744,0.7283531409168081,0.54,cross-task
+Summarization,QA,44,0.7,E3_learned,0.644,0.6409610947055882,0.392,cross-task
+Summarization,QA,44,0.7,Oracle,0.836,0.7764888026341612,0.816,cross-task
+Summarization,QA,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Summarization,QA,45,0.3,B1_source,0.744,0.5586937334510149,0.052,cross-task
+Summarization,QA,45,0.3,A_median_shift,0.708,0.6999292984100363,0.536,cross-task
+Summarization,QA,45,0.3,A_mean_shift,0.712,0.7036354056902002,0.532,cross-task
+Summarization,QA,45,0.3,B_quantile,0.692,0.685842513259894,0.56,cross-task
+Summarization,QA,45,0.3,E3_learned,0.704,0.43796330052254223,0.012,cross-task
+Summarization,QA,45,0.3,Oracle,0.832,0.7817047817047817,0.22,cross-task
+Summarization,QA,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Summarization,QA,45,0.5,B1_source,0.58,0.4900437105390966,0.08,cross-task
+Summarization,QA,45,0.5,A_median_shift,0.768,0.7670458196773986,0.564,cross-task
+Summarization,QA,45,0.5,A_mean_shift,0.776,0.7758709016393442,0.524,cross-task
+Summarization,QA,45,0.5,B_quantile,0.772,0.7711762344439984,0.56,cross-task
+Summarization,QA,45,0.5,E3_learned,0.508,0.35086867492769835,0.008,cross-task
+Summarization,QA,45,0.5,Oracle,0.792,0.7917867896726247,0.468,cross-task
+Summarization,QA,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,QA,45,0.7,B1_source,0.404,0.3801893542321836,0.104,cross-task
+Summarization,QA,45,0.7,A_median_shift,0.764,0.7479967880268575,0.552,cross-task
+Summarization,QA,45,0.7,A_mean_shift,0.756,0.7405535990744994,0.544,cross-task
+Summarization,QA,45,0.7,B_quantile,0.764,0.7468897468897469,0.56,cross-task
+Summarization,QA,45,0.7,E3_learned,0.78,0.759493449476133,0.592,cross-task
+Summarization,QA,45,0.7,Oracle,0.84,0.7855181880576527,0.804,cross-task
+Summarization,QA,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Summarization,QA,46,0.3,B1_source,0.712,0.4642857142857143,0.02,cross-task
+Summarization,QA,46,0.3,A_median_shift,0.708,0.6973014214393525,0.512,cross-task
+Summarization,QA,46,0.3,A_mean_shift,0.708,0.6963343816036873,0.504,cross-task
+Summarization,QA,46,0.3,B_quantile,0.704,0.6936274509803921,0.516,cross-task
+Summarization,QA,46,0.3,E3_learned,0.728,0.71468850698174,0.484,cross-task
+Summarization,QA,46,0.3,Oracle,0.812,0.7615423642820903,0.24,cross-task
+Summarization,QA,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Summarization,QA,46,0.5,B1_source,0.52,0.388304379740641,0.036,cross-task
+Summarization,QA,46,0.5,A_median_shift,0.832,0.8319031762295082,0.524,cross-task
+Summarization,QA,46,0.5,A_mean_shift,0.832,0.8319031762295082,0.524,cross-task
+Summarization,QA,46,0.5,B_quantile,0.832,0.8319569809871327,0.516,cross-task
+Summarization,QA,46,0.5,E3_learned,0.816,0.8150411734431291,0.572,cross-task
+Summarization,QA,46,0.5,Oracle,0.836,0.8359343737494997,0.52,cross-task
+Summarization,QA,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,QA,46,0.7,B1_source,0.34,0.2952452546513813,0.048,cross-task
+Summarization,QA,46,0.7,A_median_shift,0.772,0.7585523306053983,0.536,cross-task
+Summarization,QA,46,0.7,A_mean_shift,0.768,0.7566460794844254,0.516,cross-task
+Summarization,QA,46,0.7,B_quantile,0.768,0.7566460794844254,0.516,cross-task
+Summarization,QA,46,0.7,E3_learned,0.832,0.7838438735177866,0.772,cross-task
+Summarization,QA,46,0.7,Oracle,0.86,0.8300145701796988,0.72,cross-task
+Summarization,Dialogue,42,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Summarization,Dialogue,42,0.3,B1_source,0.54,0.5259764884338263,0.528,cross-task
+Summarization,Dialogue,42,0.3,A_median_shift,0.544,0.5233794902669074,0.492,cross-task
+Summarization,Dialogue,42,0.3,A_mean_shift,0.548,0.5152295152295152,0.44,cross-task
+Summarization,Dialogue,42,0.3,B_quantile,0.544,0.5233794902669074,0.492,cross-task
+Summarization,Dialogue,42,0.3,E3_learned,0.3,0.23076923076923078,1.0,cross-task
+Summarization,Dialogue,42,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+Summarization,Dialogue,42,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,42,0.5,B1_source,0.548,0.5426656521668745,0.608,cross-task
+Summarization,Dialogue,42,0.5,A_median_shift,0.532,0.53199251188019,0.496,cross-task
+Summarization,Dialogue,42,0.5,A_mean_shift,0.528,0.5265151515151515,0.444,cross-task
+Summarization,Dialogue,42,0.5,B_quantile,0.536,0.5359703020993343,0.492,cross-task
+Summarization,Dialogue,42,0.5,E3_learned,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,42,0.5,Oracle,0.564,0.5634342107371153,0.536,cross-task
+Summarization,Dialogue,42,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,Dialogue,42,0.7,B1_source,0.584,0.5440516273849607,0.596,cross-task
+Summarization,Dialogue,42,0.7,A_median_shift,0.516,0.49826673964604995,0.488,cross-task
+Summarization,Dialogue,42,0.7,A_mean_shift,0.5,0.4875284934157661,0.456,cross-task
+Summarization,Dialogue,42,0.7,B_quantile,0.52,0.5016280151505084,0.492,cross-task
+Summarization,Dialogue,42,0.7,E3_learned,0.7,0.4117647058823529,1.0,cross-task
+Summarization,Dialogue,42,0.7,Oracle,0.708,0.45127634625214225,0.984,cross-task
+Summarization,Dialogue,43,0.3,B0_fixed_0.5,0.304,0.23716329966329966,0.996,cross-task
+Summarization,Dialogue,43,0.3,B1_source,0.52,0.5155351721465021,0.604,cross-task
+Summarization,Dialogue,43,0.3,A_median_shift,0.544,0.5098376444689048,0.436,cross-task
+Summarization,Dialogue,43,0.3,A_mean_shift,0.56,0.5125496313102667,0.388,cross-task
+Summarization,Dialogue,43,0.3,B_quantile,0.548,0.5193861753347284,0.456,cross-task
+Summarization,Dialogue,43,0.3,E3_learned,0.304,0.23716329966329966,0.996,cross-task
+Summarization,Dialogue,43,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+Summarization,Dialogue,43,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,43,0.5,B1_source,0.532,0.5292811277941389,0.576,cross-task
+Summarization,Dialogue,43,0.5,A_median_shift,0.508,0.503030303030303,0.4,cross-task
+Summarization,Dialogue,43,0.5,A_mean_shift,0.496,0.4827586206896552,0.34,cross-task
+Summarization,Dialogue,43,0.5,B_quantile,0.516,0.5150611584026675,0.456,cross-task
+Summarization,Dialogue,43,0.5,E3_learned,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,43,0.5,Oracle,0.56,0.5125496313102667,0.812,cross-task
+Summarization,Dialogue,43,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,Dialogue,43,0.7,B1_source,0.52,0.47916666666666663,0.58,cross-task
+Summarization,Dialogue,43,0.7,A_median_shift,0.456,0.4490893771469311,0.412,cross-task
+Summarization,Dialogue,43,0.7,A_mean_shift,0.436,0.4327234104185777,0.376,cross-task
+Summarization,Dialogue,43,0.7,B_quantile,0.476,0.4629298610997229,0.456,cross-task
+Summarization,Dialogue,43,0.7,E3_learned,0.7,0.4117647058823529,1.0,cross-task
+Summarization,Dialogue,43,0.7,Oracle,0.712,0.49443882709807885,0.956,cross-task
+Summarization,Dialogue,44,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Summarization,Dialogue,44,0.3,B1_source,0.368,0.34964436248682823,0.868,cross-task
+Summarization,Dialogue,44,0.3,A_median_shift,0.484,0.47878787878787876,0.6,cross-task
+Summarization,Dialogue,44,0.3,A_mean_shift,0.5,0.48880273510984606,0.552,cross-task
+Summarization,Dialogue,44,0.3,B_quantile,0.496,0.4827586206896552,0.54,cross-task
+Summarization,Dialogue,44,0.3,E3_learned,0.304,0.23716329966329966,0.996,cross-task
+Summarization,Dialogue,44,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+Summarization,Dialogue,44,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,44,0.5,B1_source,0.56,0.49777193366936956,0.852,cross-task
+Summarization,Dialogue,44,0.5,A_median_shift,0.548,0.545900242722348,0.568,cross-task
+Summarization,Dialogue,44,0.5,A_mean_shift,0.548,0.545900242722348,0.568,cross-task
+Summarization,Dialogue,44,0.5,B_quantile,0.552,0.5512820512820513,0.54,cross-task
+Summarization,Dialogue,44,0.5,E3_learned,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,44,0.5,Oracle,0.596,0.5798598978352385,0.696,cross-task
+Summarization,Dialogue,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,Dialogue,44,0.7,B1_source,0.672,0.49502414030939007,0.892,cross-task
+Summarization,Dialogue,44,0.7,A_median_shift,0.576,0.5328256117340103,0.604,cross-task
+Summarization,Dialogue,44,0.7,A_mean_shift,0.548,0.5213405852352633,0.536,cross-task
+Summarization,Dialogue,44,0.7,B_quantile,0.552,0.5246179966044142,0.54,cross-task
+Summarization,Dialogue,44,0.7,E3_learned,0.704,0.42589374379344586,0.996,cross-task
+Summarization,Dialogue,44,0.7,Oracle,0.712,0.45315348158950053,0.988,cross-task
+Summarization,Dialogue,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Summarization,Dialogue,45,0.3,B1_source,0.392,0.3760262725779967,0.86,cross-task
+Summarization,Dialogue,45,0.3,A_median_shift,0.548,0.5409415167617283,0.576,cross-task
+Summarization,Dialogue,45,0.3,A_mean_shift,0.548,0.5389636882904937,0.56,cross-task
+Summarization,Dialogue,45,0.3,B_quantile,0.548,0.5389636882904937,0.56,cross-task
+Summarization,Dialogue,45,0.3,E3_learned,0.376,0.3521164196956608,0.892,cross-task
+Summarization,Dialogue,45,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+Summarization,Dialogue,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,45,0.5,B1_source,0.516,0.4420775005072023,0.864,cross-task
+Summarization,Dialogue,45,0.5,A_median_shift,0.5,0.49573187458650014,0.592,cross-task
+Summarization,Dialogue,45,0.5,A_mean_shift,0.508,0.5070456403597364,0.544,cross-task
+Summarization,Dialogue,45,0.5,B_quantile,0.508,0.5062224006423124,0.56,cross-task
+Summarization,Dialogue,45,0.5,E3_learned,0.5,0.3716193118980113,0.952,cross-task
+Summarization,Dialogue,45,0.5,Oracle,0.552,0.5184369840396258,0.764,cross-task
+Summarization,Dialogue,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,Dialogue,45,0.7,B1_source,0.656,0.49215797430083147,0.868,cross-task
+Summarization,Dialogue,45,0.7,A_median_shift,0.572,0.5321054380717496,0.592,cross-task
+Summarization,Dialogue,45,0.7,A_mean_shift,0.544,0.5161290322580645,0.54,cross-task
+Summarization,Dialogue,45,0.7,B_quantile,0.564,0.5323895323895325,0.56,cross-task
+Summarization,Dialogue,45,0.7,E3_learned,0.692,0.473741764400339,0.944,cross-task
+Summarization,Dialogue,45,0.7,Oracle,0.716,0.48715726214209354,0.968,cross-task
+Summarization,Dialogue,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,cross-task
+Summarization,Dialogue,46,0.3,B1_source,0.48,0.44821731748726656,0.46,cross-task
+Summarization,Dialogue,46,0.3,A_median_shift,0.468,0.45329584504842235,0.536,cross-task
+Summarization,Dialogue,46,0.3,A_mean_shift,0.464,0.44991789819376027,0.54,cross-task
+Summarization,Dialogue,46,0.3,B_quantile,0.472,0.45349761526232113,0.516,cross-task
+Summarization,Dialogue,46,0.3,E3_learned,0.356,0.3459432229967988,0.824,cross-task
+Summarization,Dialogue,46,0.3,Oracle,0.7,0.4117647058823529,0.0,cross-task
+Summarization,Dialogue,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,cross-task
+Summarization,Dialogue,46,0.5,B1_source,0.48,0.4783641499743195,0.444,cross-task
+Summarization,Dialogue,46,0.5,A_median_shift,0.476,0.47579031612645056,0.52,cross-task
+Summarization,Dialogue,46,0.5,A_mean_shift,0.484,0.48333039619346674,0.536,cross-task
+Summarization,Dialogue,46,0.5,B_quantile,0.472,0.47186479738813136,0.516,cross-task
+Summarization,Dialogue,46,0.5,E3_learned,0.512,0.4498953899430056,0.836,cross-task
+Summarization,Dialogue,46,0.5,Oracle,0.52,0.4555749128919861,0.844,cross-task
+Summarization,Dialogue,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,cross-task
+Summarization,Dialogue,46,0.7,B1_source,0.424,0.4144056217060316,0.428,cross-task
+Summarization,Dialogue,46,0.7,A_median_shift,0.516,0.48946009350053166,0.528,cross-task
+Summarization,Dialogue,46,0.7,A_mean_shift,0.5,0.47828845222791705,0.504,cross-task
+Summarization,Dialogue,46,0.7,B_quantile,0.504,0.47972610096670243,0.516,cross-task
+Summarization,Dialogue,46,0.7,E3_learned,0.524,0.495925041088463,0.536,cross-task
+Summarization,Dialogue,46,0.7,Oracle,0.704,0.43796330052254223,0.988,cross-task
+Summarization,Summarization,42,0.3,B0_fixed_0.5,0.304,0.23716329966329966,0.996,same task
+Summarization,Summarization,42,0.3,B1_source,0.696,0.674679816450928,0.444,same task
+Summarization,Summarization,42,0.3,A_median_shift,0.676,0.6619309170436902,0.496,same task
+Summarization,Summarization,42,0.3,A_mean_shift,0.676,0.6619309170436902,0.496,same task
+Summarization,Summarization,42,0.3,B_quantile,0.68,0.6655294668539702,0.492,same task
+Summarization,Summarization,42,0.3,E3_learned,0.672,0.6583333333333333,0.5,same task
+Summarization,Summarization,42,0.3,Oracle,0.764,0.6853333333333333,0.2,same task
+Summarization,Summarization,42,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Summarization,Summarization,42,0.5,B1_source,0.712,0.7118340163934427,0.524,same task
+Summarization,Summarization,42,0.5,A_median_shift,0.728,0.7279825908858166,0.492,same task
+Summarization,Summarization,42,0.5,A_mean_shift,0.724,0.7239955839293428,0.504,same task
+Summarization,Summarization,42,0.5,B_quantile,0.728,0.7279825908858166,0.492,same task
+Summarization,Summarization,42,0.5,E3_learned,0.7,0.6917081832979826,0.664,same task
+Summarization,Summarization,42,0.5,Oracle,0.732,0.7319957119313909,0.496,same task
+Summarization,Summarization,42,0.7,B0_fixed_0.5,0.704,0.42589374379344586,0.996,same task
+Summarization,Summarization,42,0.7,B1_source,0.716,0.6895279075055536,0.592,same task
+Summarization,Summarization,42,0.7,A_median_shift,0.636,0.6259392624015521,0.464,same task
+Summarization,Summarization,42,0.7,A_mean_shift,0.632,0.6223316912972086,0.46,same task
+Summarization,Summarization,42,0.7,B_quantile,0.664,0.6511396106053557,0.492,same task
+Summarization,Summarization,42,0.7,E3_learned,0.752,0.6868939883645766,0.756,same task
+Summarization,Summarization,42,0.7,Oracle,0.768,0.6375,0.9,same task
+Summarization,Summarization,43,0.3,B0_fixed_0.5,0.312,0.24977318724265474,0.988,same task
+Summarization,Summarization,43,0.3,B1_source,0.696,0.6507352941176471,0.34,same task
+Summarization,Summarization,43,0.3,A_median_shift,0.632,0.6110660173160174,0.468,same task
+Summarization,Summarization,43,0.3,A_mean_shift,0.64,0.6147524142182041,0.444,same task
+Summarization,Summarization,43,0.3,B_quantile,0.636,0.6129570084554008,0.456,same task
+Summarization,Summarization,43,0.3,E3_learned,0.616,0.6111219132801866,0.588,same task
+Summarization,Summarization,43,0.3,Oracle,0.752,0.6675531914893618,0.196,same task
+Summarization,Summarization,43,0.5,B0_fixed_0.5,0.508,0.35086867492769835,0.992,same task
+Summarization,Summarization,43,0.5,B1_source,0.684,0.6835899325525883,0.464,same task
+Summarization,Summarization,43,0.5,A_median_shift,0.688,0.6878201844262295,0.476,same task
+Summarization,Summarization,43,0.5,A_mean_shift,0.688,0.6878201844262295,0.476,same task
+Summarization,Summarization,43,0.5,B_quantile,0.692,0.6914025553471521,0.456,same task
+Summarization,Summarization,43,0.5,E3_learned,0.696,0.6959805427547363,0.492,same task
+Summarization,Summarization,43,0.5,Oracle,0.72,0.7126436781609196,0.66,same task
+Summarization,Summarization,43,0.7,B0_fixed_0.5,0.708,0.43968560989837585,0.992,same task
+Summarization,Summarization,43,0.7,B1_source,0.668,0.6484183059692641,0.536,same task
+Summarization,Summarization,43,0.7,A_median_shift,0.62,0.6094970321774446,0.464,same task
+Summarization,Summarization,43,0.7,A_mean_shift,0.612,0.6023221108906345,0.456,same task
+Summarization,Summarization,43,0.7,B_quantile,0.612,0.6023221108906345,0.456,same task
+Summarization,Summarization,43,0.7,E3_learned,0.7,0.6628364891837946,0.632,same task
+Summarization,Summarization,43,0.7,Oracle,0.78,0.6637401873272848,0.888,same task
+Summarization,Summarization,44,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Summarization,Summarization,44,0.3,B1_source,0.676,0.6475747924607111,0.416,same task
+Summarization,Summarization,44,0.3,A_median_shift,0.628,0.6166592471682248,0.528,same task
+Summarization,Summarization,44,0.3,A_mean_shift,0.616,0.6059113300492611,0.54,same task
+Summarization,Summarization,44,0.3,B_quantile,0.616,0.6059113300492611,0.54,same task
+Summarization,Summarization,44,0.3,E3_learned,0.664,0.6434634974533107,0.46,same task
+Summarization,Summarization,44,0.3,Oracle,0.76,0.6456916099773242,0.132,same task
+Summarization,Summarization,44,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Summarization,Summarization,44,0.5,B1_source,0.664,0.664,0.5,same task
+Summarization,Summarization,44,0.5,A_median_shift,0.672,0.6706509864404602,0.564,same task
+Summarization,Summarization,44,0.5,A_mean_shift,0.664,0.6622490993309316,0.572,same task
+Summarization,Summarization,44,0.5,B_quantile,0.664,0.6634615384615385,0.54,same task
+Summarization,Summarization,44,0.5,E3_learned,0.656,0.6545851809009704,0.436,same task
+Summarization,Summarization,44,0.5,Oracle,0.696,0.6811224489795918,0.716,same task
+Summarization,Summarization,44,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Summarization,Summarization,44,0.7,B1_source,0.756,0.7318681318681319,0.6,same task
+Summarization,Summarization,44,0.7,A_median_shift,0.748,0.7284997672855148,0.568,same task
+Summarization,Summarization,44,0.7,A_mean_shift,0.74,0.7211497211497211,0.56,same task
+Summarization,Summarization,44,0.7,B_quantile,0.728,0.7113752122241086,0.54,same task
+Summarization,Summarization,44,0.7,E3_learned,0.644,0.6404040404040404,0.4,same task
+Summarization,Summarization,44,0.7,Oracle,0.82,0.745906267645398,0.84,same task
+Summarization,Summarization,45,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Summarization,Summarization,45,0.3,B1_source,0.612,0.5990078544853246,0.52,same task
+Summarization,Summarization,45,0.3,A_median_shift,0.584,0.5787154060535356,0.588,same task
+Summarization,Summarization,45,0.3,A_mean_shift,0.584,0.577922077922078,0.58,same task
+Summarization,Summarization,45,0.3,B_quantile,0.588,0.5797633618931048,0.56,same task
+Summarization,Summarization,45,0.3,E3_learned,0.468,0.4634587145600361,0.792,same task
+Summarization,Summarization,45,0.3,Oracle,0.748,0.6148296691203443,0.112,same task
+Summarization,Summarization,45,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Summarization,Summarization,45,0.5,B1_source,0.648,0.6457326892109501,0.58,same task
+Summarization,Summarization,45,0.5,A_median_shift,0.652,0.6507426736250501,0.56,same task
+Summarization,Summarization,45,0.5,A_mean_shift,0.648,0.6465522781312255,0.564,same task
+Summarization,Summarization,45,0.5,B_quantile,0.652,0.6507426736250501,0.56,same task
+Summarization,Summarization,45,0.5,E3_learned,0.636,0.6040655075793174,0.784,same task
+Summarization,Summarization,45,0.5,Oracle,0.708,0.7028219700053737,0.368,same task
+Summarization,Summarization,45,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Summarization,Summarization,45,0.7,B1_source,0.696,0.6459451401311866,0.676,same task
+Summarization,Summarization,45,0.7,A_median_shift,0.66,0.631964530040354,0.576,same task
+Summarization,Summarization,45,0.7,A_mean_shift,0.66,0.631964530040354,0.576,same task
+Summarization,Summarization,45,0.7,B_quantile,0.66,0.6353496353496353,0.56,same task
+Summarization,Summarization,45,0.7,E3_learned,0.68,0.6031746031746031,0.74,same task
+Summarization,Summarization,45,0.7,Oracle,0.748,0.5838947451850678,0.928,same task
+Summarization,Summarization,46,0.3,B0_fixed_0.5,0.3,0.23076923076923078,1.0,same task
+Summarization,Summarization,46,0.3,B1_source,0.756,0.7273816121131947,0.376,same task
+Summarization,Summarization,46,0.3,A_median_shift,0.7,0.6899545266639107,0.52,same task
+Summarization,Summarization,46,0.3,A_mean_shift,0.684,0.6769233285894227,0.552,same task
+Summarization,Summarization,46,0.3,B_quantile,0.704,0.6936274509803921,0.516,same task
+Summarization,Summarization,46,0.3,E3_learned,0.564,0.5638255302120848,0.72,same task
+Summarization,Summarization,46,0.3,Oracle,0.776,0.7171945701357466,0.244,same task
+Summarization,Summarization,46,0.5,B0_fixed_0.5,0.5,0.3333333333333333,1.0,same task
+Summarization,Summarization,46,0.5,B1_source,0.78,0.7797145100049665,0.536,same task
+Summarization,Summarization,46,0.5,A_median_shift,0.776,0.775942641316177,0.516,same task
+Summarization,Summarization,46,0.5,A_mean_shift,0.78,0.77812202481806,0.592,same task
+Summarization,Summarization,46,0.5,B_quantile,0.776,0.775942641316177,0.516,same task
+Summarization,Summarization,46,0.5,E3_learned,0.716,0.6954096954096954,0.76,same task
+Summarization,Summarization,46,0.5,Oracle,0.788,0.7858585858585858,0.6,same task
+Summarization,Summarization,46,0.7,B0_fixed_0.5,0.7,0.4117647058823529,1.0,same task
+Summarization,Summarization,46,0.7,B1_source,0.764,0.7363199199127621,0.624,same task
+Summarization,Summarization,46,0.7,A_median_shift,0.72,0.7052085438986591,0.524,same task
+Summarization,Summarization,46,0.7,A_mean_shift,0.72,0.7052085438986591,0.524,same task
+Summarization,Summarization,46,0.7,B_quantile,0.712,0.6979054779806659,0.516,same task
+Summarization,Summarization,46,0.7,E3_learned,0.788,0.7335665882447568,0.752,same task
+Summarization,Summarization,46,0.7,Oracle,0.8,0.7226905670423285,0.828,same task

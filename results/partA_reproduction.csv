@@ -1,0 +1,3 @@
+dataset,published,reproduced,mean_heads
+MS MARCO (QA),0.76 ± 0.04,0.76 ± 0.04,7.6
+CNN/DM (Summary),0.60 ± 0.09,0.61 ± 0.06,6.6
