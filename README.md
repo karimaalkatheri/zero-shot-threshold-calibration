@@ -23,8 +23,8 @@ with Mistral-7B, and compare ways of moving the threshold to the target task **w
 
 | Notebook | What it does | Open |
 |---|---|---|
-| `notebooks/phase3_threshold_calibration.ipynb` | All threshold experiments, statistical tests, ablations and figures. Reads the saved TOHA features from `cache/`. CPU only, about 10–20 minutes. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/notebooks/phase3_threshold_calibration.ipynb) |
-| `notebooks/phase2_toha_reproduction.ipynb` | *Optional.* Reproduces TOHA and computes the features in `cache/` from Mistral-7B. Needs a GPU (we used an L4 on Colab Pro) and several hours. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/notebooks/phase2_toha_reproduction.ipynb) |
+| `notebooks/phase3_threshold_calibration.ipynb` | All threshold experiments, statistical tests, ablations and figures. Reads the saved TOHA features from `cache/`. CPU only, about 10–20 minutes. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/karimaalkatheri/zero-shot-threshold-calibration/blob/main/notebooks/phase3_threshold_calibration.ipynb) |
+| `notebooks/phase2_toha_reproduction.ipynb` | *Optional.* Reproduces TOHA and computes the features in `cache/` from Mistral-7B. Needs a GPU (we used an L4 on Colab Pro) and several hours. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/karimaalkatheri/zero-shot-threshold-calibration/blob/main/notebooks/phase2_toha_reproduction.ipynb) |
 
 Steps: click **Open in Colab**, then **Runtime → Run all**. The first cell downloads this repository, so the
 notebook finds the cached features by itself.
@@ -32,8 +32,8 @@ notebook finds the cached features by itself.
 To run locally instead:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/karimaalkatheri/zero-shot-threshold-calibration.git
+cd zero-shot-threshold-calibration
 pip install -r requirements.txt
 jupyter notebook notebooks/phase3_threshold_calibration.ipynb   # run it from the repository root
 ```
